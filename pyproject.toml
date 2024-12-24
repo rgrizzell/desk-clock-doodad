@@ -1,0 +1,25 @@
+[project]
+name = "desk-clock-doodad"
+description = "A CircuitPython based smart clock with extra features"
+version = "0.0.0+auto.0"
+readme = "README.md"
+authorts = [
+    {name = "Robert Grizzell"}
+]
+urls = {Homepage = "https://github.com/rgrizzell/desk-clock-doodad"}
+keywords = [
+    "adafruit",
+    "circuitpython",
+    "micropython",
+]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+optional-dependencies = {optional = {file = ["optional_requirements.txt"]}}
+
+[circup]
+circup_dependencies = [
+    "adafruit_ntp",
+    "adafruit_display_shapes",
+    "adafruit_imageload",
+]

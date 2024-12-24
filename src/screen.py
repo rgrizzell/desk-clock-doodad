@@ -17,7 +17,6 @@ except ImportError:
 
 # TODO: Flash the background for notifications.
 # TODO: Change the background color during "events".
-# TODO: Make the font a settings.toml configurable.
 # TODO: Display a little icon when connected to WiFi
 # TODO: Display a little icon when synced with NTP.
 
